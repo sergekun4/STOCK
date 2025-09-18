@@ -1,0 +1,178 @@
+/* Conteneur principal */
+.commandex {
+	width: 100%;
+	min-height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background: linear-gradient(120deg, #f8fafc 0%, #e0c3fc 100%);
+	padding: 20px;
+	box-sizing: border-box;
+}
+
+/* Carte centrale */
+.commandexx {
+	width: 100%;
+	max-width: 960px;
+	background: #ffffff;
+	border-radius: 18px;
+	box-shadow: 0 8px 24px rgba(140, 140, 200, 0.15);
+	padding: 20px;
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+/* Bloc liste */
+.commandexxx {
+	width: 100%;
+	background: #f7fafd;
+	border-radius: 14px;
+	padding: 12px;
+	box-sizing: border-box;
+	max-height: 50vh;
+	overflow: auto;
+}
+
+/* Liste des produits */
+.commandeul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+/* Élément de liste */
+.commandeli {
+	margin: 0;
+	padding: 0;
+}
+
+/* Carte produit */
+.commandexp {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	background: #ffffff;
+	border: 1px solid #eef2f7;
+	border-radius: 12px;
+	padding: 10px 12px;
+	box-sizing: border-box;
+}
+
+/* Image produit */
+.commandeximg {
+	width: 64px;
+	height: 64px;
+	border-radius: 12px;
+	overflow: hidden;
+	flex: 0 0 auto;
+	box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+	background: #f2f4f8;
+}
+.commandeximg img {
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+	display: block;
+}
+
+/* Détails produit */
+.commandexnom {
+	display: grid;
+	grid-template-columns: 1fr auto auto;
+	gap: 10px;
+	align-items: center;
+	flex: 1 1 auto;
+	color: #2d3a4a;
+	font-weight: 500;
+}
+.commandexnom > div:nth-child(1) {
+	font-weight: 600;
+}
+.commandexnom > div:nth-child(2),
+.commandexnom > div:nth-child(3) {
+	font-size: 0.95rem;
+	color: #4a5b6b;
+}
+
+/* Bouton supprimer */
+.sortirr {
+    width: 30px;
+	
+}
+
+/* Infos récapitulatives */
+.commandexx > div {
+	margin: 6px 0;
+}
+
+/* Champ montant payé */
+.commandexx input[type="number"] {
+	width: 100%;
+	max-width: 420px;
+	padding: 10px 12px;
+	border: 1px solid #e5eaf0;
+	border-radius: 10px;
+	outline: none;
+	box-sizing: border-box;
+	transition: box-shadow 0.2s ease, border-color 0.2s ease;
+	font-size: 1rem;
+}
+.commandexx input[type="number"]:focus {
+	border-color: #8ec5fc;
+	box-shadow: 0 0 0 3px rgba(142,197,252,0.25);
+}
+
+/* Ligne bouton payer */
+.commandexx > div:last-child {
+	display: flex;
+	justify-content: flex-end;
+}
+
+/* Bouton payer */
+.commandexx button {
+	background: linear-gradient(120deg, #8ec5fc 0%, #e0c3fc 100%);
+	color: #1b2330;
+	border: none;
+	border-radius: 12px;
+	padding: 10px 16px;
+	font-weight: 600;
+	cursor: pointer;
+	transition: transform 0.15s ease, box-shadow 0.15s ease;
+	box-shadow: 0 6px 16px rgba(142,197,252,0.35);
+	min-width: 140px;
+}
+.commandexx button:hover {
+	transform: translateY(-1px);
+	box-shadow: 0 10px 20px rgba(142,197,252,0.4);
+}
+.commandexx button:disabled {
+	opacity: 0.6;
+	cursor: not-allowed;
+	transform: none;
+	box-shadow: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+	.commandexx {
+		padding: 16px;
+	}
+	.commandeximg { width: 56px; height: 56px; }
+	.commandexnom { grid-template-columns: 1fr auto; }
+}
+
+@media (max-width: 480px) {
+	.commandexx {
+		padding: 14px;
+		border-radius: 14px;
+	}
+	.commandeximg { width: 48px; height: 48px; }
+	.commandexp { padding: 10px; gap: 10px; }
+	.commandexnom { grid-template-columns: 1fr; gap: 6px; }
+	.commandexx > div:last-child { justify-content: center; }
+}

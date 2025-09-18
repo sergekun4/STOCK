@@ -1,0 +1,34 @@
+﻿# Dependencies
+node_modules/
+
+# Build output
+/dist/
+/build/
+/.cache/
+/.temp/
+/.vite/
+/coverage/
+
+# Environment and secrets
+.env
+.env.*
+backend/config/serviceAccountKey.json
+backend/serviceAccountKey.json
+serviceAccountKey.json
+
+# Firebase web config (if local keys)
+src/firebaseConfig.js
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Logs
+logs/
+*.log
+*.log.*

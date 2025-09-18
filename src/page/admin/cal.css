@@ -1,0 +1,113 @@
+/* Conteneur de l'historique */
+.history {
+    margin: 20px;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Titre de l'historique */
+  .history-title {
+    margin-bottom: 15px;
+    font-size: 1.5em;
+    color: #333;
+  }
+  
+  /* Tableau des ventes */
+  .sales-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+  }
+  
+  /* En-tête du tableau */
+  .table-header {
+    background-color: #007bff;
+    color: white;
+    text-align: left;
+    padding: 10px;
+    font-weight: bold;
+    border-bottom: 2px solid #0056b3;
+  }
+  
+  /* Rangées du tableau */
+  .table-row:nth-child(even) {
+    background-color: #f2f2f2;
+  }
+  
+  .table-row:hover {
+    background-color: #e6f7ff;
+  }
+  
+  /* Cellules du tableau */
+  .table-cell {
+    padding: 10px;
+    border: 1px solid #ddd;
+    color: #555;
+  }
+  
+  /* Messages */
+  .no-sales,
+  .no-date {
+    color: #999;
+    font-style: italic;
+    margin-top: 15px;
+  }
+  
+  input[type="date"] {
+    appearance: none;
+    -webkit-appearance: none; /* Safari */
+    background-color: #ffffff;
+    border: 2px solid #4CAF50;
+    border-radius: 8px;
+    padding: 10px 15px;
+    font-size: 16px;
+    color: #333333;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.3s ease-in-out;
+  }
+
+  input[type="date"]:focus {
+    border-color: #2E7D32;
+    box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+  }
+
+  input[type="date"]::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    filter: invert(50%);
+  }
+
+@media (max-width: 1024px) {
+  .history {
+    margin: 10px;
+    padding: 10px;
+  }
+  .sales-table {
+    font-size: 0.95em;
+  }
+}
+@media (max-width: 768px) {
+  .history {
+    margin: 5px;
+    padding: 5px;
+  }
+  .sales-table, .table-cell, .table-header {
+    font-size: 0.9em;
+    padding: 6px;
+  }
+}
+@media (max-width: 480px) {
+  .history {
+    margin: 2px;
+    padding: 2px;
+  }
+  .sales-table, .table-cell, .table-header {
+    font-size: 0.8em;
+    padding: 3px;
+  }
+  .history-title {
+    font-size: 1.1em;
+  }
+}
